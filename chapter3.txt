@@ -1,1 +1,1 @@
-This is chapter thrhbjjee where we'll commit two files.
+This is chapter three where we'll commit two files.
